@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ),
+    url('./image/Caminhão.jpeg');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    background: rgba(255,255,255,0.92);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1{
+    text-align: center;
+    color: #8f2323;
+    font-size: 3rem;
+}
+
+.linha{
+    width: 120px;
+    height: 4px;
+    background: #8f2323;
+    margin: 15px auto 30px;
+    border-radius: 10px;
+}
+
+.descricao{
+    text-align: center;
+    color: #444;
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    line-height: 1.8;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card{
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+.card h2{
+    color: #8f2323;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.card p{
+    color: #555;
+    line-height: 1.7;
+}
+
+.voltar{
+    display: block;
+    width: fit-content;
+    margin: 40px auto 0;
+    padding: 15px 30px;
+    background: #8f2323;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.voltar:hover{
+    background: #b12d2d;
+    transform: scale(1.05);
+}
+
+.titulo-galeria{
+    text-align: center;
+    color: #ffffff;
+    font-size: 2.5rem;
+    margin: 50px 0 30px;
+}
+
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.foto{
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.foto img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.foto:hover img{
+    transform: scale(1.1);
+}
+
+.texto{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(
+        transparent,
+        rgba(247, 247, 247, 0.8)
+    );
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-align: center;
+}
